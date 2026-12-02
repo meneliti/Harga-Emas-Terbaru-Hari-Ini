@@ -2,21 +2,21 @@
 
 Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indonesia** — ANTAM (Logam Mulia), Pegadaian, Bank BSI, dan penjual lainnya — diurutkan dari **termurah ke termahal**. Data diperbarui otomatis **setiap 6 jam**.
 
-> 📅 **Data per tanggal: 2 Desember 2026** — terakhir diperbarui: 02 Desember 2026, 17:43 WIB
+> 📅 **Data per tanggal: 2 Desember 2026** — terakhir diperbarui: 02 Desember 2026, 23:43 WIB
 
 ## 📊 Ringkasan Harga Emas per Gram
 
 | Indikator | Harga |
 |---|---|
-| 🟢 **Termurah** | **Rp2.117.006** (Harga Emas.com) |
+| 🟢 **Termurah** | **Rp2.165.270** (Harga Emas.com) |
 | 🔴 **Termahal** | Rp2.690.000 (Harga Emas.org) |
-| ⚖️ **Rata-rata 18 penyedia** | Rp2.411.118 |
+| ⚖️ **Rata-rata 18 penyedia** | Rp2.413.839 |
 
 ## 📋 Tabel Harga Emas per Gram (Termurah → Termahal)
 
 | Peringkat | Penyedia | Jenis Emas | Harga Jual/gram | Buyback/gram | Selisih Jual–Buyback |
 |---|---|---|---|---|---|
-| 1 | **Harga Emas.com** | Emas Spot | Rp2.117.006 | – | – |
+| 1 | **Harga Emas.com** | Emas Spot | Rp2.165.270 | – | – |
 | 2 | **Bank BSI** | Emas | Rp2.260.000 | Rp2.187.000 | Rp73.000 |
 | 3 | **Hartadinata Abadi** | EMASKU | Rp2.292.000 | – | – |
 | 4 | **Galeri 24** | GALERI 24 | Rp2.351.000 | Rp2.215.000 | Rp136.000 |
@@ -31,12 +31,12 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 | 13 | **Harga Emas.com** | Antam | Rp2.495.000 | – | – |
 | 14 | **Harga Emas.net** | Emas LM Batangan Antam | Rp2.497.000 | Rp2.150.000 | Rp347.000 |
 | 15 | **Cermati** | Emas Antam | Rp2.499.000 | – | – |
-| 16 | **Harga Emas.com** | Pegadaian | Rp2.535.000 | – | – |
+| 16 | **Harga Emas.com** | Pegadaian | Rp2.533.000 | – | – |
 | 17 | **Harga Emas.org** | Emas Logam Mulia Antam | Rp2.690.000 | Rp2.421.000 | Rp269.000 |
 
 | Peringkat | Penyedia | Jenis Emas | Harga Jual/gram | Buyback/gram | Selisih Jual–Buyback |
 |---|---|---|---|---|---|
-| 1 | **Harga Emas.com** | Emas Spot | Rp2.117.006 | – | – |
+| 1 | **Harga Emas.com** | Emas Spot | Rp2.165.270 | – | – |
 | 2 | **Bank BSI** | Emas | Rp2.260.000 | Rp2.187.000 | Rp73.000 |
 | 3 | **Hartadinata Abadi** | EMASKU | Rp2.292.000 | – | – |
 | 4 | **Galeri 24** | GALERI 24 | Rp2.351.000 | Rp2.215.000 | Rp136.000 |
@@ -51,7 +51,7 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 | 13 | **Harga Emas.com** | Antam | Rp2.495.000 | – | – |
 | 14 | **Harga Emas.net** | Emas LM Batangan Antam | Rp2.497.000 | Rp2.150.000 | Rp347.000 |
 | 15 | **Cermati** | Emas Antam | Rp2.499.000 | – | – |
-| 16 | **Harga Emas.com** | Pegadaian | Rp2.535.000 | – | – |
+| 16 | **Harga Emas.com** | Pegadaian | Rp2.533.000 | – | – |
 | 17 | **Harga Emas.org** | Emas Logam Mulia Antam | Rp2.690.000 | Rp2.421.000 | Rp269.000 |
 
 ## 📖 Keterangan
