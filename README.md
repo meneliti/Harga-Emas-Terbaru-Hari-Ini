@@ -2,7 +2,7 @@
 
 Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indonesia** — ANTAM (Logam Mulia), Pegadaian, Bank BSI, dan penjual lainnya — diurutkan dari **termurah ke termahal**. Data diperbarui otomatis **setiap 6 jam**.
 
-> 📅 **Data per tanggal: 3 Desember 2026** — terakhir diperbarui: 03 Desember 2026, 17:43 WIB
+> 📅 **Data per tanggal: 3 Desember 2026** — terakhir diperbarui: 03 Desember 2026, 23:43 WIB
 
 ## 📊 Ringkasan Harga Emas per Gram
 
@@ -10,7 +10,7 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 |---|---|
 | 🟢 **Termurah** | **Rp2.165.861** (Harga Emas.com) |
 | 🔴 **Termahal** | Rp2.690.000 (Harga Emas.org) |
-| ⚖️ **Rata-rata 18 penyedia** | Rp2.426.462 |
+| ⚖️ **Rata-rata 18 penyedia** | Rp2.427.638 |
 
 ## 📋 Tabel Harga Emas per Gram (Termurah → Termahal)
 
@@ -18,7 +18,7 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 |---|---|---|---|---|---|
 | 1 | **Harga Emas.com** | Emas Spot | Rp2.165.861 | – | – |
 | 2 | **Bank BSI** | Emas | Rp2.275.000 | Rp2.202.000 | Rp73.000 |
-| 3 | **Hartadinata Abadi** | EMASKU | Rp2.277.000 | – | – |
+| 3 | **Hartadinata Abadi** | EMASKU | Rp2.297.000 | – | – |
 | 4 | **Harga Emas.org** | Emas Logam Mulia Pegadaian | Rp2.351.000 | – | – |
 | 5 | **Galeri 24** | ANTAM NON PEGADAIAN | Rp2.355.000 | Rp2.087.000 | Rp268.000 |
 | 6 | **Galeri 24** | GALERI 24 | Rp2.363.000 | Rp2.227.000 | Rp136.000 |
@@ -38,7 +38,7 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 |---|---|---|---|---|---|
 | 1 | **Harga Emas.com** | Emas Spot | Rp2.165.861 | – | – |
 | 2 | **Bank BSI** | Emas | Rp2.275.000 | Rp2.202.000 | Rp73.000 |
-| 3 | **Hartadinata Abadi** | EMASKU | Rp2.277.000 | – | – |
+| 3 | **Hartadinata Abadi** | EMASKU | Rp2.297.000 | – | – |
 | 4 | **Harga Emas.org** | Emas Logam Mulia Pegadaian | Rp2.351.000 | – | – |
 | 5 | **Galeri 24** | ANTAM NON PEGADAIAN | Rp2.355.000 | Rp2.087.000 | Rp268.000 |
 | 6 | **Galeri 24** | GALERI 24 | Rp2.363.000 | Rp2.227.000 | Rp136.000 |
