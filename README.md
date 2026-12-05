@@ -2,7 +2,7 @@
 
 Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indonesia** — ANTAM (Logam Mulia), Pegadaian, Bank BSI, dan penjual lainnya — diurutkan dari **termurah ke termahal**. Data diperbarui otomatis **setiap 6 jam**.
 
-> 📅 **Data per tanggal: 5 Desember 2026** — terakhir diperbarui: 05 Desember 2026, 11:43 WIB
+> 📅 **Data per tanggal: 5 Desember 2026** — terakhir diperbarui: 05 Desember 2026, 17:43 WIB
 
 ## 📊 Ringkasan Harga Emas per Gram
 
@@ -10,7 +10,7 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 |---|---|
 | 🟢 **Termurah** | **Rp2.241.595** (Harga Emas.com) |
 | 🔴 **Termahal** | Rp2.690.000 (Harga Emas.org) |
-| ⚖️ **Rata-rata 18 penyedia** | Rp2.451.035 |
+| ⚖️ **Rata-rata 18 penyedia** | Rp2.458.976 |
 
 ## 📋 Tabel Harga Emas per Gram (Termurah → Termahal)
 
@@ -18,16 +18,16 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 |---|---|---|---|---|---|
 | 1 | **Harga Emas.com** | Emas Spot | Rp2.241.595 | – | – |
 | 2 | **Bank BSI** | Emas | Rp2.295.000 | Rp2.222.000 | Rp73.000 |
-| 3 | **Hartadinata Abadi** | EMASKU | Rp2.317.000 | – | – |
+| 3 | **Hartadinata Abadi** | EMASKU | Rp2.352.000 | – | – |
 | 4 | **Harga Emas.org** | Emas Logam Mulia Pegadaian | Rp2.385.000 | – | – |
-| 5 | **Galeri 24** | GALERI 24 | Rp2.385.000 | Rp2.247.000 | Rp138.000 |
-| 6 | **Galeri 24** | ANTAM NON PEGADAIAN | Rp2.389.000 | Rp2.117.000 | Rp272.000 |
-| 7 | **Galeri 24** | UBS | Rp2.408.000 | Rp2.223.000 | Rp185.000 |
-| 8 | **Sampoerna Gold** | unknown | Rp2.443.000 | Rp2.339.000 | Rp104.000 |
-| 9 | **Aneka Logam** | Logam Mulia ANTAM Certicard gramasi 100 gram produksi tahun  | Rp2.456.000 | Rp2.225.000 | Rp231.000 |
+| 5 | **Galeri 24** | GALERI 24 | Rp2.407.000 | Rp2.267.000 | Rp140.000 |
+| 6 | **Galeri 24** | ANTAM NON PEGADAIAN | Rp2.411.000 | Rp2.136.000 | Rp275.000 |
+| 7 | **Galeri 24** | UBS | Rp2.430.000 | Rp2.243.000 | Rp187.000 |
+| 8 | **Sampoerna Gold** | unknown | Rp2.458.000 | Rp2.374.000 | Rp84.000 |
+| 9 | **Aneka Logam** | Logam Mulia ANTAM Certicard gramasi 100 gram produksi tahun  | Rp2.460.000 | Rp2.250.000 | Rp210.000 |
 | 10 | **Cermati** | Emas Antam | Rp2.499.000 | – | – |
-| 11 | **Aneka Logam** | LM Antam produksi tahun 2026 | Rp2.510.000 | Rp2.225.000 | Rp285.000 |
-| 12 | **Galeri 24** | LOTUS ARCHI | Rp2.511.000 | Rp2.223.000 | Rp288.000 |
+| 11 | **Galeri 24** | LOTUS ARCHI | Rp2.511.000 | Rp2.243.000 | Rp268.000 |
+| 12 | **Aneka Logam** | LM Antam produksi tahun 2026 | Rp2.525.000 | Rp2.250.000 | Rp275.000 |
 | 13 | **Harga Emas.net** | Emas LM Batangan Antam | Rp2.525.000 | Rp2.224.000 | Rp301.000 |
 | 14 | **Harga Emas.com** | Emas Antam | Rp2.525.000 | Rp2.224.000 | Rp301.000 |
 | 15 | **Harga Emas.com** | Antam | Rp2.525.000 | – | – |
@@ -38,16 +38,16 @@ Pantauan **harga emas batangan per gram** dari **18 penyedia emas resmi di Indon
 |---|---|---|---|---|---|
 | 1 | **Harga Emas.com** | Emas Spot | Rp2.241.595 | – | – |
 | 2 | **Bank BSI** | Emas | Rp2.295.000 | Rp2.222.000 | Rp73.000 |
-| 3 | **Hartadinata Abadi** | EMASKU | Rp2.317.000 | – | – |
+| 3 | **Hartadinata Abadi** | EMASKU | Rp2.352.000 | – | – |
 | 4 | **Harga Emas.org** | Emas Logam Mulia Pegadaian | Rp2.385.000 | – | – |
-| 5 | **Galeri 24** | GALERI 24 | Rp2.385.000 | Rp2.247.000 | Rp138.000 |
-| 6 | **Galeri 24** | ANTAM NON PEGADAIAN | Rp2.389.000 | Rp2.117.000 | Rp272.000 |
-| 7 | **Galeri 24** | UBS | Rp2.408.000 | Rp2.223.000 | Rp185.000 |
-| 8 | **Sampoerna Gold** | unknown | Rp2.443.000 | Rp2.339.000 | Rp104.000 |
-| 9 | **Aneka Logam** | Logam Mulia ANTAM Certicard gramasi 100 gram produksi tahun  | Rp2.456.000 | Rp2.225.000 | Rp231.000 |
+| 5 | **Galeri 24** | GALERI 24 | Rp2.407.000 | Rp2.267.000 | Rp140.000 |
+| 6 | **Galeri 24** | ANTAM NON PEGADAIAN | Rp2.411.000 | Rp2.136.000 | Rp275.000 |
+| 7 | **Galeri 24** | UBS | Rp2.430.000 | Rp2.243.000 | Rp187.000 |
+| 8 | **Sampoerna Gold** | unknown | Rp2.458.000 | Rp2.374.000 | Rp84.000 |
+| 9 | **Aneka Logam** | Logam Mulia ANTAM Certicard gramasi 100 gram produksi tahun  | Rp2.460.000 | Rp2.250.000 | Rp210.000 |
 | 10 | **Cermati** | Emas Antam | Rp2.499.000 | – | – |
-| 11 | **Aneka Logam** | LM Antam produksi tahun 2026 | Rp2.510.000 | Rp2.225.000 | Rp285.000 |
-| 12 | **Galeri 24** | LOTUS ARCHI | Rp2.511.000 | Rp2.223.000 | Rp288.000 |
+| 11 | **Galeri 24** | LOTUS ARCHI | Rp2.511.000 | Rp2.243.000 | Rp268.000 |
+| 12 | **Aneka Logam** | LM Antam produksi tahun 2026 | Rp2.525.000 | Rp2.250.000 | Rp275.000 |
 | 13 | **Harga Emas.net** | Emas LM Batangan Antam | Rp2.525.000 | Rp2.224.000 | Rp301.000 |
 | 14 | **Harga Emas.com** | Emas Antam | Rp2.525.000 | Rp2.224.000 | Rp301.000 |
 | 15 | **Harga Emas.com** | Antam | Rp2.525.000 | – | – |
